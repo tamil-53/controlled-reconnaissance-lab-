@@ -1,1 +1,0 @@
-Provided by another learner for reference with permission. These screenshots are not individually generated evidence for this participant. Replace or supplement with your own original practical evidence as required.
